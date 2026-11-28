@@ -1,0 +1,219 @@
+{
+  "heroCards": [
+    {
+      "id": "hc-10",
+      "label": "Poster 01",
+      "category": "Poster",
+      "variant": "square",
+      "yOffset": 202,
+      "imageSrc": "/posters/virat-kohli-82.jpg"
+    },
+    {
+      "id": "hc-9",
+      "label": "Mahindra Xylo",
+      "category": "Reels",
+      "variant": "tall",
+      "yOffset": 124,
+      "videoSrc": "/videos/mahindra-xylo.mp4"
+    },
+    {
+      "id": "hc-8",
+      "label": "Poster 02",
+      "category": "Poster",
+      "variant": "square",
+      "yOffset": 147,
+      "imageSrc": "/posters/avengers-doomsday.jpg"
+    },
+    {
+      "id": "hc-7",
+      "label": "Black Squad",
+      "category": "Shorts",
+      "variant": "tall",
+      "yOffset": 21,
+      "videoSrc": "/videos/black-squad-final.mp4"
+    },
+    {
+      "id": "hc-6",
+      "label": "Poster 03",
+      "category": "Poster",
+      "variant": "square",
+      "yOffset": 66,
+      "imageSrc": "/posters/kisthenics-800k.jpg"
+    },
+    {
+      "id": "hc-5",
+      "label": "Dindugal Re-Edit",
+      "category": "Reels",
+      "variant": "tall",
+      "yOffset": 89,
+      "videoSrc": "/videos/dindugal-re-edit.mp4"
+    },
+    {
+      "id": "hc-4",
+      "label": "Poster 04",
+      "category": "Poster",
+      "variant": "square",
+      "yOffset": 234,
+      "imageSrc": "/posters/peak-cinema-loading.jpg"
+    },
+    {
+      "id": "hc-3",
+      "label": "X500 Series",
+      "category": "Shorts",
+      "variant": "tall",
+      "yOffset": 65,
+      "videoSrc": "/videos/x500-series.mp4"
+    },
+    {
+      "id": "hc-2",
+      "label": "Poster 05",
+      "category": "Poster",
+      "variant": "square",
+      "yOffset": 76,
+      "imageSrc": "/posters/unstoppable-goat.jpg"
+    },
+    {
+      "id": "hc-1",
+      "label": "SLX Edit",
+      "category": "Reels",
+      "variant": "tall",
+      "yOffset": 0,
+      "videoSrc": "/videos/slx.mp4"
+    }
+  ],
+  "heroLoopExtraPosters": [
+    "/posters/avengers-endgame-thanos.jpg",
+    "/posters/akini-sirage-collage.jpg",
+    "/posters/graphic-design-workshop-ps.jpg",
+    "/posters/founder-mathesh-brandid.jpg",
+    "/posters/merry-christmas-mgr.jpg"
+  ],
+  "heroLoopExtraVideos": [
+    "/videos/wedding-package.mp4",
+    "/videos/black-squad.mp4",
+    "/videos/black-squad-v2.mp4",
+    "/videos/mahindra-xylo.mp4",
+    "/videos/x500-series.mp4"
+  ],
+  "selectedWorks": [
+    {
+      "id": "work-1",
+      "title": "Sports & Cinema Posters",
+      "category": "Graphic Design Posters",
+      "mediaKind": "image",
+      "posters": [
+        "/posters/virat-kohli-82.jpg",
+        "/posters/avengers-doomsday.jpg"
+      ],
+      "hoverColor": "#b30219",
+      "hoverGradient": "linear-gradient(160deg, rgba(179,2,25,0.72) 0%, rgba(18,18,18,0.88) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    },
+    {
+      "id": "work-2",
+      "title": "Brand Promotion",
+      "category": "Reels & Motion",
+      "mediaKind": "video",
+      "videoSrc": "/works/Brand%20Promotion.mp4",
+      "hoverColor": "#e11d48",
+      "hoverGradient": "linear-gradient(160deg, rgba(225,29,72,0.7) 0%, rgba(24,24,27,0.86) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    },
+    {
+      "id": "work-3",
+      "title": "Creator & Cinema Posters",
+      "category": "Graphic Design Posters",
+      "mediaKind": "image",
+      "posters": [
+        "/posters/kisthenics-800k.jpg",
+        "/posters/peak-cinema-loading.jpg"
+      ],
+      "hoverColor": "#d97706",
+      "hoverGradient": "linear-gradient(160deg, rgba(217,119,6,0.68) 0%, rgba(18,18,18,0.88) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    },
+    {
+      "id": "work-4",
+      "title": "Tech Store Marketing",
+      "category": "Reels & Shorts",
+      "mediaKind": "video",
+      "videoSrc": "/works/Tech%20Srore%20Markting.mp4",
+      "hoverColor": "#7c3aed",
+      "hoverGradient": "linear-gradient(160deg, rgba(124,58,237,0.7) 0%, rgba(24,24,27,0.86) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    },
+    {
+      "id": "work-5",
+      "title": "Visual Art & Branding Posters",
+      "category": "Graphic Design Content",
+      "mediaKind": "image",
+      "posters": [
+        "/posters/unstoppable-goat.jpg",
+        "/posters/avengers-endgame-thanos.jpg"
+      ],
+      "hoverColor": "#0284c7",
+      "hoverGradient": "linear-gradient(160deg, rgba(2,132,199,0.68) 0%, rgba(15,23,42,0.88) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    },
+    {
+      "id": "work-6",
+      "title": "Travels Promotion",
+      "category": "Reels & Video",
+      "mediaKind": "video",
+      "videoSrc": "/works/Travels%20Promotion.mp4",
+      "hoverColor": "#059669",
+      "hoverGradient": "linear-gradient(160deg, rgba(5,150,105,0.7) 0%, rgba(18,18,18,0.86) 100%)",
+      "href": "https://www.instagram.com/satheem_visuals?evlk=MW42NDBpbzd3aXVzNQ%3D%3D&utm_source=qr"
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "title": "LONG-FORM VIDEO",
+      "description": "I shape longer videos into engaging viewing experiences through thoughtful editing, storytelling, sound, and pacing. Every cut is designed to keep the content clear and connected.",
+      "direction": "rtl",
+      "layout": "single",
+      "media": [
+        {
+          "label": "Long-Form Edit Preview",
+          "videoSrc": "/uploads/videos/11491436-uhd_3840_2160_60fps-mx04usb9-f2re.mp4"
+        }
+      ]
+    },
+    {
+      "number": "02",
+      "title": "REELS & SHORTS",
+      "description": "I edit engaging short-form videos for Instagram Reels and YouTube Shorts, combining smooth transitions, pacing, and visual effects to keep viewers interested.",
+      "direction": "ltr",
+      "layout": "triple",
+      "media": [
+        {
+          "label": "Reel 01",
+          "imageSrc": "/uploads/posters/screenshot-2026-11-28-133314-mx04jaw1-2820.png"
+        },
+        {
+          "label": "Reel 02",
+          "imageSrc": "/uploads/posters/screenshot-2026-11-28-133340-mx04jly6-dyvp.png"
+        },
+        {
+          "label": "Reel 03",
+          "imageSrc": "/uploads/posters/screenshot-2026-11-28-133249-mx04jw5j-z1qp.png"
+        }
+      ]
+    },
+    {
+      "number": "03",
+      "title": "GRAPHIC DESIGN",
+      "description": "I create eye-catching posters and social media creatives that combine typography, imagery, and composition to communicate messages with clarity and visual impact.",
+      "direction": "rtl",
+      "layout": "single",
+      "media": [
+        {
+          "label": "Poster & Creative Preview",
+          "imageSrc": "/uploads/posters/messi-jpg-mx04bvgw-m2wy.jpeg"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-28T08:13:09.467Z"
+}
